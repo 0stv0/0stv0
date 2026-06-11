@@ -1,30 +1,31 @@
-# Howdy, I’m Mikołaj
-**Turning unemployment into custom-build tools.**
+### 👋 Howdy, I'm Mikołaj.
+--- 
 
-### Backend
-![Java](https://img.shields.io/badge/Java-ffffff.svg?style=for-the-badge&logo=openjdk&logoColor=000000)
-![Spring Boot](https://img.shields.io/badge/Spring%20Boot-ffffff.svg?style=for-the-badge&logo=springboot&logoColor=000000)
-![NodeJS](https://img.shields.io/badge/Node.js-ffffff.svg?style=for-the-badge&logo=node.js&logoColor=000000)
-![Express](https://img.shields.io/badge/Express-ffffff.svg?style=for-the-badge&logo=express&logoColor=000000)
-![TypeScript](https://img.shields.io/badge/TypeScript-ffffff.svg?style=for-the-badge&logo=typescript&logoColor=000000)
-![Go](https://img.shields.io/badge/Go-ffffff.svg?style=for-the-badge&logo=go&logoColor=000000)
-![Fiber](https://img.shields.io/badge/Fiber-ffffff.svg?style=for-the-badge&logo=gofiber&logoColor=000000)
+Full-stack developer building custom tools from scratch. I avoid unnecessary abstractions and 'magic' frameworks, preferring to understand how things work under the hood. I focus on clean code, type safety, and efficient architecture over just getting features shipped.
 
-### Databases
-![MySQL](https://img.shields.io/badge/MySQL-ffffff.svg?style=for-the-badge&logo=mysql&logoColor=000000)
-![MongoDB](https://img.shields.io/badge/MongoDB-ffffff.svg?style=for-the-badge&logo=mongodb&logoColor=000000)
-![Redis](https://img.shields.io/badge/Redis-ffffff.svg?style=for-the-badge&logo=redis&logoColor=000000)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-ffffff.svg?style=for-the-badge&logo=postgresql&logoColor=000000)
+---
 
-### Frontend
-![JavaScript](https://img.shields.io/badge/JavaScript-ffffff.svg?style=for-the-badge&logo=javascript&logoColor=000000)
-![React](https://img.shields.io/badge/React-ffffff.svg?style=for-the-badge&logo=react&logoColor=000000)
-![Next.js](https://img.shields.io/badge/Next.js-ffffff.svg?style=for-the-badge&logo=nextdotjs&logoColor=000000)
-![Vite](https://img.shields.io/badge/Vite-ffffff.svg?style=for-the-badge&logo=vite&logoColor=000000)
-![Mantine](https://img.shields.io/badge/Mantine-ffffff.svg?style=for-the-badge&logo=mantine&logoColor=000000)
-![Sass](https://img.shields.io/badge/Sass-ffffff.svg?style=for-the-badge&logo=sass&logoColor=000000)
+### 🎓 Education
+Currently pursuing my degree at Polish-Japanese Academy of Information Technology (PJAIT), focusing on deep-dive into CS fundamentals and architectural design.
 
-### Tools & Ecosystem
-![NPM](https://img.shields.io/badge/NPM-ffffff.svg?style=for-the-badge&logo=npm&logoColor=000000)
-![Git](https://img.shields.io/badge/Git-ffffff.svg?style=for-the-badge&logo=git&logoColor=000000)
-![Linux](https://img.shields.io/badge/Linux-ffffff.svg?style=for-the-badge&logo=linux&logoColor=000000)
+---
+
+<p align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="java" width="40" height="40"/>&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" alt="spring" width="40" height="40"/>&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" alt="nodejs" width="40" height="40"/>&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" alt="express" width="40" height="40"/>&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="html5" width="40" height="40"/>&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="css3" width="40" height="40"/>&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sass/sass-original.svg" alt="sass" width="40" height="40"/>&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/>&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/>&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="react" width="40" height="40"/>&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="mysql" width="40" height="40"/>&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" alt="postgresql" width="40" height="40"/>&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redis/redis-original.svg" alt="redis" width="40" height="40"/>&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" alt="mongodb" width="40" height="40"/>&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/npm/npm-original-wordmark.svg" alt="npm" width="40" height="40"/>&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" alt="github" width="40" height="40"/>&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/>
+</p>
