@@ -15,15 +15,6 @@ Currently studying CS at Polish-Japanese Academy of Information Technology (PJAI
 
 ---
 
-### What I build
-
-I tend to write my own things instead of reaching for libraries. Recent examples:
-
-- **[Jolt](https://github.com/0stv0/jolt)** — lightweight Java REST framework. Routing, middleware, cron workers, event bus, error handling — zero Spring, zero boilerplate.
-- **[endlang](https://github.com/0stv0/endlang)** — Node.js REST framework with a custom DSL for defining endpoints.
-
----
-
 <p align="left">
   <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
   <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white"/>
