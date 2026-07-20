@@ -1,24 +1,18 @@
 ```console
-$ cd /personal
+$ cd ~/personal
 $ whoami
 Fullstack Dev / Software Engineer
 
 $ status
 Freelance / PJAIT Student
 
-$ cd /stack
+$ cd ~/langs_dbs
 $ ls -l
-total 12
+total 7
 -r--r--r-- 1 0stv0 0stv0 4096 Jul 20 13:33 java.lang
 -r--r--r-- 1 0stv0 0stv0 4096 Jul 20 13:33 typescript.lang
 -r--r--r-- 1 0stv0 0stv0 4096 Jul 20 13:33 rust.lang
 -r--r--r-- 1 0stv0 0stv0 4096 Jul 20 13:33 lua.lang
--r--r--r-- 1 0stv0 0stv0 4096 Jul 20 13:33 nextjs.framework
--r--r--r-- 1 0stv0 0stv0 4096 Jul 20 13:33 react.framework
--r--r--r-- 1 0stv0 0stv0 4096 Jul 20 13:33 sass.framework
--r--r--r-- 1 0stv0 0stv0 4096 Jul 20 13:33 mantine.framework
--r--r--r-- 1 0stv0 0stv0 4096 Jul 20 13:33 spring.framework
--r--r--r-- 1 0stv0 0stv0 4096 Jul 20 13:33 express.framework
 -r--r--r-- 1 0stv0 0stv0 4096 Jul 20 13:33 sql.database
 -r--r--r-- 1 0stv0 0stv0 4096 Jul 20 13:33 mongo.database
 -r--r--r-- 1 0stv0 0stv0 4096 Jul 20 13:33 redis.database
