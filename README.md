@@ -1,7 +1,7 @@
 ```console
 $ cd ~/personal
 $ whoami
-Software Architect / Engineer
+FullStack Developer
 
 $ status
 Freelance / PJAIT Student
