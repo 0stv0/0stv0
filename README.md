@@ -8,11 +8,10 @@ Freelance / PJAIT Student
 
 $ cd ~/langs_dbs
 $ ls -l
-total 8
+total 7
 -r--r--r-- 1 0stv0 0stv0 4096 Jul 20 13:33 java.lang
 -r--r--r-- 1 0stv0 0stv0 4096 Jul 20 13:33 kotlin.lang
 -r--r--r-- 1 0stv0 0stv0 4096 Jul 20 13:33 typescript.lang
--r--r--r-- 1 0stv0 0stv0 4096 Jul 20 13:33 rust.lang
 -r--r--r-- 1 0stv0 0stv0 4096 Jul 20 13:33 lua.lang
 -r--r--r-- 1 0stv0 0stv0 4096 Jul 20 13:33 sql.database
 -r--r--r-- 1 0stv0 0stv0 4096 Jul 20 13:33 mongo.database
@@ -33,8 +32,6 @@ total 8
   <img src="https://img.shields.io/badge/React-1a1b26?style=for-the-badge&logo=react&logoColor=c0caf5" />
   <img src="https://img.shields.io/badge/Sass-1a1b26?style=for-the-badge&logo=sass&logoColor=c0caf5" />
   <img src="https://img.shields.io/badge/Mantine-1a1b26?style=for-the-badge&logo=mantine&logoColor=c0caf5" />
-  <img src="https://img.shields.io/badge/Rust-1a1b26?style=for-the-badge&logo=rust&logoColor=c0caf5" />
-  <img src="https://img.shields.io/badge/Cargo-1a1b26?style=for-the-badge&logo=rust&logoColor=c0caf5" />
   <img src="https://img.shields.io/badge/Lua-1a1b26?style=for-the-badge&logo=lua&logoColor=c0caf5" />
   <img src="https://img.shields.io/badge/PostgreSQL-1a1b26?style=for-the-badge&logo=postgresql&logoColor=c0caf5" />
   <img src="https://img.shields.io/badge/MySQL-1a1b26?style=for-the-badge&logo=mysql&logoColor=c0caf5" />
